@@ -44,7 +44,7 @@ class HTMLCleanerApp(ctk.CTk):
             "body": ctk.CTkFont(family="Segoe UI", size=13),
             "small": ctk.CTkFont(family="Segoe UI", size=12),
             # Use a font with reliable Persian/Arabic shaping on Windows for mixed FA/EN text.
-            "mono": ctk.CTkFont(family="Tahoma", size=13),
+            "mono": ctk.CTkFont(family="Segoe UI", size=13),
             "badge": ctk.CTkFont(family="Segoe UI", size=11, weight="bold"),
         }
 
